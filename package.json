@@ -1,0 +1,17 @@
+{
+  "name": "prisma7-test",
+  "version": "0.1.0",
+  "description": "test project to familiarize with prisma 7",
+  "keywords": [
+    "prisma",
+    "orm",
+    "test"
+  ],
+  "license": "MIT",
+  "author": "Markus Möller",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "test": "vitest"
+  }
+}
