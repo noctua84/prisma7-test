@@ -4,3 +4,12 @@
 
 # node
 node_modules
+
+# environment config
+.env
+
+# prisma
+/generated
+
+# compiled
+dist
